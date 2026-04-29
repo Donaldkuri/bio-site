@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white flex flex-col items-center justify-center min-h-screen font-mono">
+
+  <h1 class="text-3xl md:text-5xl tracking-widest">
+    Just another random Kdsnzp
+  </h1>
+
+  <p class="mt-4 text-sm md:text-base opacity-80">
+    Error Time out reff take me back to 53K
+  </p>
+
+</body>
+</html>
